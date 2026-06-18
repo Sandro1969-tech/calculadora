@@ -1,16 +1,26 @@
-# React + Vite
+# 🧮 Calculadora em React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é uma calculadora simples desenvolvida em **React** com **Vite** e estilizada em **CSS**.  
+Foi criado para fins de aprendizado e prática de conceitos básicos de componentes, estado e estilização no React, desafio DIO
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologias utilizadas
+- [React](https://react.dev/) – Biblioteca para construção da interface
+- [Vite](https://vitejs.dev/) – Ferramenta de build e servidor de desenvolvimento
+- CSS – Estilização customizada
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📂 Estrutura do projeto
+- `src/App.jsx` → Componente principal que renderiza a calculadora
+- `src/Calculator.jsx` → Lógica e interface da calculadora
+- `src/Calculator.css` → Estilos modernos para os botões e display
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Como rodar o projeto
+
+Clone o repositório:
+```bash
+git clone https://github.com/seu-usuario/calculadora.git
